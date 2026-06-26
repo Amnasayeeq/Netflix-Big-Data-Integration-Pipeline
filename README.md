@@ -10,7 +10,7 @@ A production-quality **Apache Spark ETL pipeline** built on **Databricks Communi
 
 The pipeline ingests a pre-merged Unity Catalog dataset, applies systematic data cleaning and feature engineering, persists results as a partitioned Delta table, and produces **10 data visualisation charts** from **8 Spark SQL analytical queries**.
 
-**Video Demo:** https://drive.google.com/file/d/1rgmmP-5uRDx8DsWZMzAOs4r6-teKxrAC/view?usp=drive_link 
+**Video Demo:**  [Data integration video ](https://drive.google.com/file/d/1rgmmP-5uRDx8DsWZMzAOs4r6-teKxrAC/view?usp=sharing)
 
 **Dataset:** [Kaggle — netflix-rotten-tomatoes-metacritic-imdb](https://www.kaggle.com/datasets/ashishgup/netflix-rotten-tomatoes-metacritic-imdb)
 

@@ -2,12 +2,6 @@
 ### B142 — Data Integration | Gisma University of Applied Sciences
 
 > **Student:** Amna | **ID:** GH1039590 | **June 2026**
-
-[![Databricks](https://img.shields.io/badge/Platform-Databricks-FF3621?logo=databricks)](https://databricks.com)
-[![PySpark](https://img.shields.io/badge/Engine-PySpark%203.x-E25A1C?logo=apache-spark)](https://spark.apache.org)
-[![Python](https://img.shields.io/badge/Language-Python%203.10-3776AB?logo=python)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-
 ---
 
 ##  Project Overview
